@@ -1,0 +1,54 @@
+* {
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    margin-bottom: 4px;
+
+}
+body {
+    display: flex;
+    justify-content: center;
+
+}
+.page {
+    width: 400px;
+    border: 1px solid black;
+    padding: 0.8rem,0.5rem;
+    border-radius: 10px;
+    height: 100vh;
+}
+
+.Logo {
+    display: flex;
+    justify-content: space-between;
+}
+.profile-section {
+    display: flex;
+    justify-content: space-between;
+}
+.follow-section {
+    display: flex;
+    gap: 10px;
+}
+.button-group {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+.button-group > button {
+    width: 50%;
+}
+.tab-nav {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+
+}
+.tab-nav > button {
+    width: 33%;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+}
+
